@@ -1,0 +1,9 @@
+backtesting
+evaluation
+features
+football_ai
+ingestion
+models
+normalization
+prediction
+training

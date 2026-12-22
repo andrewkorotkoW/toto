@@ -1,0 +1,9 @@
+pyproject.toml
+src/football_ai/__init__.py
+src/football_ai/main.py
+src/football_ai/match.py
+src/football_ai.egg-info/PKG-INFO
+src/football_ai.egg-info/SOURCES.txt
+src/football_ai.egg-info/dependency_links.txt
+src/football_ai.egg-info/top_level.txt
+tests/test_match.py
